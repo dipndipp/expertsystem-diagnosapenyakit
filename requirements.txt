@@ -1,0 +1,5 @@
+experta==1.9.4
+frozendict==1.2
+schema==0.7.5
+streamlit>=1.32.0
+ 
